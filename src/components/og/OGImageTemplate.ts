@@ -30,6 +30,7 @@ export function OGImageTemplate({
 				justifyContent: "space-between",
 				width: "100%",
 				height: "100%",
+				boxSizing: "border-box",
 				backgroundImage: `url(${bgImageBase64})`,
 				backgroundSize: "cover",
 				backgroundPosition: "center",
@@ -42,6 +43,9 @@ export function OGImageTemplate({
 						src: logoBase64,
 						width: 80,
 						height: 80,
+						style: {
+							flexShrink: 0,
+						},
 					},
 				},
 				{
