@@ -38,7 +38,6 @@ Oh yes the HTML5 structure that I discussed here is a good HTML5 structure accor
 
 The tag above is used to define that an HTML document is HTML5.
 
-
 ```html
 <html lang="id" prefix="og: http://ogp.me/ns#">
 ```
@@ -201,6 +200,7 @@ So if all the codes above are combined it will be as follows,
 Okay, enough discussion of the structure of HTML5 is good, this time only to arrive at the closing tag `</head>`. In the next post, I will discuss this good HTML5 structure further. Hopefully useful and keep the spirit to continue learning.
 
 ## References
+
 - [Facebook for Developers: The Facebook Crawler](https://developers.facebook.com/docs/sharing/webmasters/crawler)
 - [Google Developers: Configure the Viewport](https://developers.google.com/speed/docs/insights/ConfigureViewport)
 - [Google Developers: Critical Rendering Path](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/)

@@ -32,7 +32,7 @@ Ketiga platform tersebut sangat cocok digunakan untuk orang yang hanya ingin fok
 
 Saat ini mulai banyak pengembang perangkat lunak yang memanfaatkan Markdown sebagai sarana untuk menulis blog. Bagi teman-teman yang belum tahu mengenai Markdown, Markdown merupakan suatu bahasa markah yang memiliki sintaks sederhana dan ditulis dalam format teks.
 
-Mungkin teman-teman bertanya-tanya mengapa Markdown banyak dimanfaatkan sebagai sarana menulis blog oleh para pengembang perangkat lunak?  Apa tidak lebih mudah menulis menggunakan editor yang memiliki fitur [WYSIWYG](https://en.wikipedia.org/wiki/WYSIWYG) (_What you see is what you get_) layaknya pada platform [Blogspot](https://www.blogger.com), [Wordpress](https://wordpress.com) dan [Medium](https://medium.com/)? 🤔 Jawaban singkatnya karena Markdown sederhana.
+Mungkin teman-teman bertanya-tanya mengapa Markdown banyak dimanfaatkan sebagai sarana menulis blog oleh para pengembang perangkat lunak? Apa tidak lebih mudah menulis menggunakan editor yang memiliki fitur [WYSIWYG](https://en.wikipedia.org/wiki/WYSIWYG) (_What you see is what you get_) layaknya pada platform [Blogspot](https://www.blogger.com), [Wordpress](https://wordpress.com) dan [Medium](https://medium.com/)? 🤔 Jawaban singkatnya karena Markdown sederhana.
 
 Analoginya, kenapa masih banyak orang yang masih menggunakan aplikasi _sticky note_ atau notepad yang sederhana daripada alat yang canggih seperti Google Docs atau Microsoft Word. Ya karena mereka sederhana, bukan? Terkadang hal-hal yang sederhana lebih berguna daripada yang canggih.
 
@@ -121,7 +121,7 @@ Dari animasi di atas kita dapat menarik suatu kesimpulan yakni satu-satunya hal 
 
 Setelah semua hal telah dipersiapkan dengan baik, langkah terakhir untuk membuat blog kita dapat diakses khalayak ramai adalah membuatnya _online_. Ada banyak pilihan penyedia layanan _hosting_ yang dapat kita gunakan. Mulai dari yang berbayar hingga yang gratis. Dan Netlify merupakan salah satu penyedia layanan _hosting_ yang gratis dengan ketentuan tertentu.
 
-Lantas apa untungnya kita menggunakan Netlify? 🤔 
+Lantas apa untungnya kita menggunakan Netlify? 🤔
 
 Sebelum menjawab pertanyaan tersebut, mungkin saya perlu menanyakan suatu hal. Teman-teman saya yang budiman pasti sudah mengetahui apa itu repositori bukan? Kalau belum, anggaplah repositori itu seperti tempat penyimpanan kode kita secara _online_ yang memiliki riwayat semua perubahan kode yang telah kita lakukan.
 
@@ -139,9 +139,10 @@ Menurut saya kombinasi Nuxt.js, Tailwind CSS dan Netlify itu sangat cocok bagi t
 
 Pada akhirnya, semua _tool_ yang saya sebutkan di atas hanyalah sebuah _tool_ untuk membantu kita meraih tujuan. Jadi apapun _tool_ yang teman-teman gunakan asalkan itu dapat mengantarkan ke tujuan, ya silahkan teman-teman mempergunakan _tool_ tersebut dengan maksimal.
 
-_Omong-omong_, terima kasih telah membaca, semoga bermanfaat! 🙌 
+_Omong-omong_, terima kasih telah membaca, semoga bermanfaat! 🙌
 
 ## Referensi
+
 - [Markdown](https://www.markdownguide.org/)
 - [Nuxt.js](https://nuxtjs.org)
 - [Tailwind CSS](https://tailwindcss.com)

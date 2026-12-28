@@ -135,7 +135,7 @@ colliding group is in the working tree:
   'tools/memory-model/litmus-tests/Z6.0+pooncelock+pooncelock+pombonce.litmus'
 ```
 
-The clone finishes, but at the very end git prints a long warning: *"the following paths have collided (e.g. case-sensitive paths on a case-insensitive filesystem) and only one from the same colliding group is in the working tree"*.
+The clone finishes, but at the very end git prints a long warning: _"the following paths have collided (e.g. case-sensitive paths on a case-insensitive filesystem) and only one from the same colliding group is in the working tree"_.
 
 The kernel has files whose names differ only by capitalization. Look at the warning list. `xt_CONNMARK.h` and `xt_connmark.h` live in the same directory. Same for `xt_DSCP.h` and `xt_dscp.h`. The only difference between each pair is capitalization. On Linux these are two different files. On macOS's APFS[^apfs], which is case-insensitive by default, they are treated as the same file. Only one file from each colliding pair ends up on disk.
 

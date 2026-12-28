@@ -25,4 +25,5 @@ pnpm-debug.log*
 
 # IDE settings
 .idea/
+.claude/settings.local.json
 

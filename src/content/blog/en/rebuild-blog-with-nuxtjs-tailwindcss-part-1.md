@@ -30,6 +30,7 @@ I see my friends in college start writing an article in [Medium](https://medium.
 By the way, I don't provide a TLDR section because I think each section on this post is not too long to read. But if you think this article is long enough for you. You can jump out on to the section you want to read by using this link below:
 
 ## What JS framework/library I will use?
+
 Back off to the topic. In a few moments later I thought, sometimes I just want to write short sentences to express my feeling, can I do that in Medium? Probably, but I think Medium is not a place to do that.
 
 Medium has had a lot of users. The writing experience there is so good. Medium focuses on content, many great writers write on medium.
@@ -38,14 +39,16 @@ But in my opinion, my blog is not just the content I write, but also the blog it
 
 After long consideration, I decided to rebuild my own blog. I commit making my site more personal, writing there more frequent and spread it to the world more often. Here's come for the questions I mentioned above again.
 
-There are three choices for me regarding JS framework, they are jQuery, React and Vue. 
+There are three choices for me regarding JS framework, they are jQuery, React and Vue.
 
 ### jQuery
+
 Since my first blog, I start using jQuery as my main JS library. The only thing I do to start using this library is importing its JavaScript file onto HTML directly. Its popularity and simplicity over vanilla JS have proven.
 
 Besides that, there is a lot of jQuery plugin I can choose. But sadly, jQuery popularity starts decreasing over time, with arising Angular, React and Vue.
 
 ### React
+
 The second choice is React. I've started learning React but always has difficulty. Because of the nature of React that let the community build everything on top of React itself, it makes me difficult to choose which plugin is suitable for my project.
 
 If it's not difficult, it does take me a long time to choose between many add-ons available. And I do agree that the community behind React is massive. React is backed by Facebook, with an infinite resource available.
@@ -59,6 +62,7 @@ const element = <h1>Hello, world!</h1>;
 It's written directly inside the JS file. JS and JSX also can be combined with each other like; looping inside JSX or stating a JS variable that contains JSX.
 
 ### Vue
+
 The last choice is Vue. Friends of mine, [Naufal Rabbani](https://github.com/bosnaufal) introduce me to learn Vue about two years ago when I was in the first year of college. He said that if I want to get productive quickly, I should go with Vue because the learning curve is easy.
 
 I just knew jQuery back then. Like jQuery does, to start using Vue, I only need to import its JS file into HTML.
@@ -98,9 +102,11 @@ So yeah, Nuxt.js does make me faster to develop Vue application. Enhanced with s
 This blog is powered by Nuxt as well, you can check out the source code in my Github repository here, [jefrydco](https://github.com/jefrydco/jefrydco).
 
 ## What CSS framework/library I will use?
+
 For CSS framework, I also have several options to choose. They are Bootstrap, Bulma, Vuetify, and Tailwind.
 
 ### Bootstrap
+
 I really like [Bootstrap](https://getbootstrap.com) since I started my first blog, it has many components that can be used in my site. I don't have to deal with searching many other libraries for this and that.
 
 Then I start thinking, although Bootstrap is a complete package for frontend development, that will be overkilled if I only need to use it in my site.
@@ -112,12 +118,14 @@ Another thing that I regret if I use Bootstrap is it depends on jQuery, what if 
 But the main problem hasn't been solved yet, Bootstrap and its JavaScript frameworks give me anything that I don't need.
 
 ### Bulma
+
 [Bulma](https://bulma.io) is similar to Bootstrap without JavaScript functionality, the creator stated that Bulma is **environment agnostic**. It means that Bulma can lie on top of any JavaScript framework/library.
 
 My previous CSS framework for this blog is using Bulma, and for the interactive feature, I only use vanilla JavaScript.
 
 ### Vuetify
-[Vuetify](https://vuetifyjs.com) is also similar enough with Bootstrap. But it's specific to Vue. It uses [Material Design](https://material.io/design) by Google. 
+
+[Vuetify](https://vuetifyjs.com) is also similar enough with Bootstrap. But it's specific to Vue. It uses [Material Design](https://material.io/design) by Google.
 
 Vuetify has been my main CSS framework since I was learning Vue. I also use it to build Reblood official website and another simple project as well. It solved the problem that Bootstrap has by code splitting its component.
 
@@ -130,6 +138,7 @@ Now Material design has changed, the version 2 coming with the more flexible and
 Currently, Vuetify is also developing version 2. And it will use the newest material design system.
 
 ### Tailwind
+
 The problem I have when I use CSS framework is that the framework itself is overkill for my needed. The second problem is about styling. I just don't want my site to be identical or similar to another site.
 
 [Tailwind](https://tailwindcss.com) can overcome it. They solve both problems I have. Tailwind doesn't have default theme, there are no built-in UI components, has no opinion about the site I build should look like. So, how can that possible?
@@ -141,7 +150,8 @@ Even if there is something that doesn't cover by Tailwind. It functionality can 
 I choose Tailwind over several options above. It does provide a way that I can easily develop this site freely.
 
 ## How I style my site to get the best reading experience?
-I don't dismiss that Medium has the best reading experience among other sites I known. If I open Medium content page, I'll only see a very clean display and centred article. There is no distraction there. The font size is quite big and easy to read. 
+
+I don't dismiss that Medium has the best reading experience among other sites I known. If I open Medium content page, I'll only see a very clean display and centred article. There is no distraction there. The font size is quite big and easy to read.
 
 And because of that, many sites borrow Medium style to get that level reading experience. So do I. I start designing the content page with that kind of experience.
 
@@ -160,6 +170,7 @@ For another page of this site, I create as simple as possible. The homepage just
 I also give the reader options to choose whether they want to read in light mode or dark mode. You can switch the button on the top right of every page.
 
 ## Close Though
+
 In this part, I have answered 3 out of 8 questions about the cycle of rebuilding my blog.
 
 I use Nuxt.js as the main tool, the main reason is its server-side rendering feature. It really helped to make my blog more lightweight and SEO friendly.

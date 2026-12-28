@@ -47,6 +47,7 @@ Bayangkan jika ada situs web yang memiliki kode HTML5 seperti berikut,
 Di dalam tag `<head></head>` terdapat banyak sekali sumber daya eksternal, belum lagi JavaScript eksternal yang terletak sebelum tag penutup `</body>`. Ada banyak sumber daya eksternal yang harus dimuat terlebih dahulu sehingga pengguna tidak dapat melihat tampilan awal secara langsung.
 
 ## Tampilan Awal
+
 Tampilan awal yang dimaksud di sini adalah tampilan yang dilihat pengguna tanpa harus menggulung layar terlebih dahulu. Tampilan awal ini lebih dikenal dengan istilah di atas lipatan atau _[above the fold](https://www.optimizely.com/optimization-glossary/above-the-fold/)_. Sedangkan tampilan di bawahnya disebut di bawah lipatan atau _below the fold_. Untuk lebih memahami istilah di atas lipatan, teman-teman dapat melihat gambar di bawah ini,
 
 ![Above the fold](../../../assets/blog/2017-09-01-above-the-fold-blog-amp-image-by-jefrydco.jpg)
@@ -64,12 +65,15 @@ Jika teman-teman mengecek halaman yang belum teroptimasi dengan baik menggunakan
 Salah satu peringatan yang dapat dioptimasi adalah menghilangkan pemuatan JavaScript dan CSS yang dapat menghalangi pe-_render_-an konten. Sesuai dengan permasalahan yang saya uraikan di atas, pos kali ini juga bakalan menghilangkan peringatan tersebut dan membuat skor Google PageSpeed situs web teman-teman menjadi lebih baik.
 
 ## Solusi
+
 Kita harus membuat tampilan awal dapat dilihat pengguna secara langsung terlebih dahulu, walaupun bagian bawahnya masih belum termuat sempurna. Solusinya adalah dengan menggunakan metode pemisahan CSS. CSS yang digunakan untuk menampilkan tampilan awal dipisah dan diletakkan di dalam tag `<style></style>` secara internal. Kemudian sisanya diletakkan berkas lain dan dimuat menggunakan link preload.
 
 ### Pemisahan CSS
+
 Ada beberapa hal yang harus dipersiapkan sebelum pemisahan CSS dilakukan.
 
 ### Menggabungkan Semua CSS Eksternal
+
 Pastikan teman-teman telah menggabungkan semua CSS eksternal menjadi satu. Yang perlu diperhatikan ketika menggabungkannya menjadi satu adalah urutan peletakkannya. CSS _framework_ diletakkan paling atas kemudian diikuti CSS lainnya yang bergantung pada CSS _framework_ tersebut.
 
 Contohnya misal situs web teman-teman menggunakan bootstrap dan CSS kustom buatan teman-teman sendiri, urutan ketika digabungkan adalah bootstrap terlebih dahulu kemudian CSS kustom. Mengapa urutan penggabungan CSS sangat penting? Karena ketika CSS dibaca oleh peramban jika terdapat aturan yang sama, maka yang digunakan oleh peramban adalah aturan terakhir.
@@ -85,17 +89,20 @@ Contohnya misal situs web teman-teman menggunakan bootstrap dan CSS kustom buata
 ```
 
 ### Minify
+
 Jika CSS yang teman-teman gunakan dalam keadaan unminify seperti contoh sebelumnya, silahkan _minify_ terlebih dahulu. Tujuannya agar ukuran CSS menjadi lebih kecil. Teman-teman dapat menggunakan tool berikut untuk melakukan _minify_,
 
 - [CSS Optimizer](https://css.github.io/csso/csso.html)
 - [Code Beauty: CSS Beautify and Minify](https://codebeautify.org/css-beautify-minify)
 
 ### Pemisahan
+
 Untuk memisahkan CSS antara yang digunakan untuk menampilkan tampilan awal dengan yang tidak, teman-teman dapat menggunakan tool berikut, [Critical Path CSS Generator](https://jonassebastianohlsson.com/criticalpathcssgenerator/) untuk versi gratis dan tool berikut, [Critical CSS](https://criticalcss.com/) untuk versi berbayar.
 
 Silahkan teman-teman mem-_paste_-kan semua CSS yang telah digabungkan dan di-_minify_ tadi ke form di sebelah kiri. _Paste_-kan juga tautan halaman yang ingin dipisahkan CSS-nya. Kemudian silahkan klik tombol Create Critical Path CSS. Setelah proses selesai, akan muncul form baru di sebelah kanan berisi CSS yang digunakan untuk menampilkan tampilan awal. _Copy_ CSS tersebut dan letakkan di dalam tag `<style></style>` secara internal.
 
 **Sebelum Pemisahan**
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -118,6 +125,7 @@ Silahkan teman-teman mem-_paste_-kan semua CSS yang telah digabungkan dan di-_mi
 ```
 
 **Sesudah Pemisahan**
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -141,18 +149,21 @@ Silahkan teman-teman mem-_paste_-kan semua CSS yang telah digabungkan dan di-_mi
 ```
 
 ## Link Preload
+
 Setelah teman-teman berhasil memisahkan CSS antara yang digunakan untuk menampilkan tampilan awal dan yang tidak dan menaruhnya di dalam tag `<style></style>` secara internal. Hal tersebut tidak akan berdampak banyak kalau tidak digabung dengan link preload.
 
 Link preload digunakan untuk memprioritaskan pemuatan suatu sumber daya sebelum peramban selesai memparse dokumen HTML5 seluruhnya. Cara kerjanya adalah ketika peramban menemukan tag link dengan atribut `rel="preload"`, peramban secara langsung memuat sumber daya tersebut namun tidak dieksekusi terlebih dahulu. Setelah selesai memproses dokumen secara keseluruhan, baru memproses sumber daya yang dimuat menggunakan atribut `rel="preload"`.
 
 Untuk menggunakan fitur ini, silahkan teman teman mengubah atribut `rel="stylesheet"` yang ada pada tag link menjadi `rel="preload"`.
 
-*Sebelum Atribut Dirubah*
+_Sebelum Atribut Dirubah_
+
 ```html
   <link rel="stylesheet" href="URL CSS eksternal yang telah digabung dan diminify">
 ```
 
-*Sesudah Atribut Dirubah*
+_Sesudah Atribut Dirubah_
+
 ```html
   <link rel="preload" href="URL CSS eksternal yang telah digabung dan diminify">
 ```
@@ -216,6 +227,7 @@ function e(){var e=Array.prototype.slice.call(document.querySelectorAll("link[re
 Oke cukup sekian pembahasan mengenai jalur _rendering_ penting dan link preload kali ini. Kode di atas masih belum teroptimasi dengan baik karena masih terdapat beberapa JavaScript eksternal. Pada pos selanjutnya saya akan bahas mengenai cara menggabungkan beberapa JavaScript eksternal tersebut dengan lebih aman. Semoga bermanfaat dan tetap semangat untuk terus belajar.
 
 ## Referensi
+
 - [Github Fillament Group: loadCSS](https://github.com/filamentgroup/loadCSS)
 - [Google Developers Web Fundamentals: Critical Rendering Path](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/)
 - [Google Developers Web Fundamentals: Optimizing the Critical Rendering Path](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/optimizing-critical-rendering-path)

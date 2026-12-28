@@ -12,11 +12,11 @@ tags:
 
 Sebelum pembahasan mengenai versi ribet konsep pemrograman berorientasi objek pada JavaScript ini dimulai, perlu saya garis bawahi bahwa konsep yang akan di bahas pada artikel ini adalah **versi paling ribet**.
 
-Jadi kalau teman-teman ingin mencari referensi yang mudah dimengerti, saya sarankan untuk mencari referensi yang lain saja. 😅 
+Jadi kalau teman-teman ingin mencari referensi yang mudah dimengerti, saya sarankan untuk mencari referensi yang lain saja. 😅
 
 Tetapi kalau teman-teman ingin tahu lebih lanjut dan memaksa untuk membaca pembahasan di bawah ini, saya salut dengan teman-teman, mengapa?
 
-Karena menurut pendapat saya, kalau versi ribetnya ajah kita telah memahami apalagi versi _gampang_-nya, ibaratnya seperti sepotong kue (_piece of cake_, ungkapan dari Bahasa Inggris yang berarti muda/_gampang_) kan? 😎 
+Karena menurut pendapat saya, kalau versi ribetnya ajah kita telah memahami apalagi versi _gampang_-nya, ibaratnya seperti sepotong kue (_piece of cake_, ungkapan dari Bahasa Inggris yang berarti muda/_gampang_) kan? 😎
 
 Oke langsung saja, pertama-tama untuk dapat memahami versi ribet konsep pemrograman berorientasi objek pada JavaScript, kita harus memahami terlebih dahulu beberapa konsep pendahulunya. Konsep tersebut adalah objek, _this_, kelas dan prototipe yang akan di bahas pada poin 1 - 4.
 
@@ -98,7 +98,7 @@ nama
 // 'jefrydco'
 ```
 
-katakanlah kita mendeklarasikan sebuah variabel bernama `nama` menggunakan kata kunci `var`. Kita dapat mengakses variabel tersebut menggunakan `window.nama` ataupun hanya `nama` saja. Hal tersebut tidak berlaku jika kita mendeklarasikan variabel menggunakan `let` dan `const`. Lebih lanjut mengenai `let` dan `const` akan dibahas dilain kesempatan. 😁 
+katakanlah kita mendeklarasikan sebuah variabel bernama `nama` menggunakan kata kunci `var`. Kita dapat mengakses variabel tersebut menggunakan `window.nama` ataupun hanya `nama` saja. Hal tersebut tidak berlaku jika kita mendeklarasikan variabel menggunakan `let` dan `const`. Lebih lanjut mengenai `let` dan `const` akan dibahas dilain kesempatan. 😁
 
 Begitu pula jika kita mendeklarasikan sebuah fungsi, secara otomatis fungsi tersebut akan dilekatkan pada objek global,
 
@@ -739,7 +739,7 @@ kucing
 
 Tetapi jika kita melihatnya lebih detail, ternyata objek `kucing` tersebut memiliki objek lain bernama `__proto__`. Dan di dalam proto tersebut terdapat 3 objek lain, yang pertama adalah _method_ `makan`, yang kedua adalah properti `constructor` dan yang ketiga adalah objek `__proto__` yang mengarah ke kelas `Object`.
 
-![__proto__ JavaScript](../../../assets/blog/2020-01-01-proto-javascript-by-jefrydco.png)
+![**proto** JavaScript](../../../assets/blog/2020-01-01-proto-javascript-by-jefrydco.png)
 
 Walaupun _method_ `makan` tersebut terletak di dalam objek `__proto__`, kita dapat mengaksesnya secara langsung dengan cara `kucing.makan()`.
 
@@ -946,7 +946,7 @@ var Burung = (function() {
 })()
 ```
 
-Wah mengapa kode di atas malah terlihat lebih rumit daripada kode sebelumnya? 🤦‍♂️ 
+Wah mengapa kode di atas malah terlihat lebih rumit daripada kode sebelumnya? 🤦‍♂️
 
 Secara sekilas kode di atas memang terlihat lebih rumit. Tetapi kalau kita telah memahami ekspresi fungsi yang segera dipanggil, kita bisa memahami bahwa sebenarnya deklarasi kelas beserta deklarasi _method_ yang dimilikinya dipindahkan ke dalam ekspresi fungsi yang segera dipanggil. Ekspresi fungsi yang segera dipanggil tersebut mengembalikan nilai kelas yang kita deklarasikan di dalamnya.
 
@@ -1120,7 +1120,7 @@ Walaupun pada saat artikel ini ditulis konsep enkapsulasi dan abstraksi masih be
 
 _Oya_, kalau teman-teman merasa penjelasan di atas terlalu panjang dan membingungkan, teman-teman dapat membaca penjelasan yang lebih singkat dan interaktif oleh Mbak [Lydia Hallie](https://twitter.com/lydiahallie), [JavaScript Visualized: Prototypal Inheritance](https://dev.to/lydiahallie/javascript-visualized-prototypal-inheritance-47co).
 
-Akhir kata, terima kasih telah membaca dan semoga bermanfaat! 🙌 
+Akhir kata, terima kasih telah membaca dan semoga bermanfaat! 🙌
 
 ## Referensi
 

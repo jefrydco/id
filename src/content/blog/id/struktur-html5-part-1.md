@@ -200,6 +200,7 @@ Sehingga jika semua kode di atas digabungkan akan menjadi seperti berikut,
 Oke cukup sekian pembahasan mengenai struktur HTML5 yang baik kali ini hanya sampai pada tag penutup `</head>`. Di pos selanjutnya saya akan bahas lanjutan struktur HTML5 yang baik ini sampai tuntas. Semoga bermanfaat dan tetap semangat untuk terus belajar.
 
 ## Referensi
+
 - [Facebook for Developers: The Facebook Crawler](https://developers.facebook.com/docs/sharing/webmasters/crawler)
 - [Google Developers: Configure the Viewport](https://developers.google.com/speed/docs/insights/ConfigureViewport)
 - [Google Developers: Critical Rendering Path](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/)

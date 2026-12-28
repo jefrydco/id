@@ -35,7 +35,7 @@ Katakanlah kita ingin membuat input tersebut menjadi fokus melalui JavaScript. K
 
 Permasalahannya, terkadang kita **tidak dapat mengakses properti refs** yang dimaksud. Karena `ref` sendiri **dibuat dari hasil dari pemanggilan fungsi render**. Lebih lanjut mengenai penjelasan ini, teman-teman dapat membacanya pada bagian [API Ref - Vue.js](https://docs.vuejs.id/v2/api/#ref).
 
-Sebelum melanjutkan ke bagian selanjutnya, mari kita segarkan pemahaman  mengenai `ref` dan `$refs` terlebih dahulu.
+Sebelum melanjutkan ke bagian selanjutnya, mari kita segarkan pemahaman mengenai `ref` dan `$refs` terlebih dahulu.
 
 `ref` adalah atribut HTML atau props dari sebuah komponen. Nilainya akan menjadi nama referensi. Sedangkan, `$refs` merupakan properti _instance_. Kita dapat mengakses nama referensi yang telah kita deklarasikan sebelumnya menggunakan `ref` dari properti ini.
 
@@ -68,7 +68,6 @@ export default {
 Mengakses `$refs.input` secara langsung pada `created` akan menghasilkan nilai undefined. Seperti yang saya deskripsikan di atas, `ref` dibuat dari hasil pemanggilan fungsi render. Dan `created` **dipanggil sebelum fungsi render**.
 
 Tetapi, hal aneh terjadi jika kita hanya mencetak nilai `$refs`. Konsol akan menampilkan properti input. Mengapa hal tersebut dapat terjadi? [Dion DiFelice](https://stackoverflow.com/users/2337996/dion-difelice) memberikan penjelasan ringkas di sebuah utas StackOverflow, [Vue.js refs are undefined, even though this.$refs show they're there](https://stackoverflow.com/a/58203295):
-
 
 > ... is that `self.refs` is **passed by reference**. So, by the time you viewed the console, the rest of the data finished loading in a matter of milliseconds. And `self.$refs.mapRef` is **not passed by reference**, so it remains `undefined`, as it was during runtime.
 
@@ -273,7 +272,7 @@ Katakanlah cara di atas tidak ada yang bisa diandalkan. Jadi, apa yang dapat kit
 
 Sebelum melanjutkan pembahasan, saya ingin menceritakan bagaimana saya menemukan solusi dari permasalahan tersebut.
 
-Beberapa hari yang lalu, saya menemukan bahwa demo interaktif pada artikel "Membuat Sistem Reaktivitas Seperti Vue.js Versi Sederhana" baik pada [bagian 1](/blog/create-reactivity-system-vuejs-javascript-part-1/) dan [bagian 2](/blog/create-reactivity-system-vuejs-javascript-part-2/)  tidak bekerja. Saya mencurigai hal tersebut dikarenakan tag `<script></script>` yang tidak dapat dieksekusi di dalam `<template></template>` ketika _production_.
+Beberapa hari yang lalu, saya menemukan bahwa demo interaktif pada artikel "Membuat Sistem Reaktivitas Seperti Vue.js Versi Sederhana" baik pada [bagian 1](/blog/create-reactivity-system-vuejs-javascript-part-1/) dan [bagian 2](/blog/create-reactivity-system-vuejs-javascript-part-2/) tidak bekerja. Saya mencurigai hal tersebut dikarenakan tag `<script></script>` yang tidak dapat dieksekusi di dalam `<template></template>` ketika _production_.
 
 Saya mencari tahu cara lain untuk meng-_inject_ dan menjalankan JavaScript setelah peramban (_browser_) selesai memuat kodenya.
 

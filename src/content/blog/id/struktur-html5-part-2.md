@@ -167,7 +167,7 @@ Selain itu, jika teman-teman telah dianggap sebagai orang yang berpengaruh bagi 
 
 ![Elon musk search result](../../../assets/blog/2017-08-01-elon-musk-search-result-image-by-jefrydco.jpg)
 
-Lebih lanjut mengenai informasi apa ajah yang dapat kita cantumkan di dalam tag ini akan dibahas pada pos lain. 
+Lebih lanjut mengenai informasi apa ajah yang dapat kita cantumkan di dalam tag ini akan dibahas pada pos lain.
 
 Sehingga jika semua kode di atas digabungkan akan menjadi seperti berikut,
 
@@ -219,6 +219,7 @@ Yang perlu diperhatikan adalah struktur di atas tidak secara mutlak harus teman-
 Walaupun terlihat remeh, menggunakan tag HTML5 sesuai dengan fungsinya dan menambahkan informasi ld+json adalah salah satu usaha kita untuk menjadikan WWW lebih bermakna dan mudah dimengerti, baik oleh manusia maupun mesin pencari. Oke cukup sekian pembahasan mengenai struktur HTML5 yang baik kali ini. Semoga bermanfaat dan tetap semangat untuk terus belajar.
 
 ## Referensi
+
 - [JSON for Linking Data](https://json-ld.org/)
 - [Mozilla Developers Network: HTML Element Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
 - [Schema.org](https://schema.org/)

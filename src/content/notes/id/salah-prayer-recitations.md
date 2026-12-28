@@ -59,6 +59,7 @@ Cukup niatkan di dalam hati shalat apa yang akan dikerjakan (Subuh, Dzuhur, Asha
 <p lang="ar">الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ﴿٢﴾ الرَّحْمٰنِ الرَّحِيمِ ﴿٣﴾ مَالِكِ يَوْمِ الدِّينِ ﴿٤﴾ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴿٥﴾ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ﴿٦﴾ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ ﴿٧﴾</p>
 
 **Transliterasi:**
+
 1. Alhamdu lillaahi rabbil-'aalamiin
 2. Ar-rahmaanir-rahiim
 3. Maaliki yawmid-diin
@@ -67,6 +68,7 @@ Cukup niatkan di dalam hati shalat apa yang akan dikerjakan (Subuh, Dzuhur, Asha
 6. Siraatal-ladziina an'amta 'alaihim ghairil-maghdhuubi 'alaihim wa ladh-dhaalliin
 
 **Terjemahan:**
+
 1. Segala puji bagi Allah, Tuhan seluruh alam,
 2. Yang Maha Pengasih, Maha Penyayang,
 3. Pemilik hari pembalasan.
@@ -84,7 +86,7 @@ Setelah Al-Fatihah, ucapkan: **Aamiin**
 
 **Terjemahan:** Maha Suci Tuhanku Yang Maha Agung.
 
-*Dibaca 3 kali (minimal)*
+_Dibaca 3 kali (minimal)_
 
 **Sumber:** [Jami' At-Tirmidzi 262](https://sunnah.com/tirmidhi:262), dari Hudzaifah. Dinilai Hasan Shahih.
 
@@ -116,7 +118,7 @@ Setelah Al-Fatihah, ucapkan: **Aamiin**
 
 **Terjemahan:** Maha Suci Tuhanku Yang Maha Tinggi.
 
-*Dibaca 3 kali (minimal)*
+_Dibaca 3 kali (minimal)_
 
 **Sumber:** [Jami' At-Tirmidzi 262](https://sunnah.com/tirmidhi:262), dari Hudzaifah. Dinilai Hasan Shahih.
 
@@ -142,7 +144,7 @@ Setelah Al-Fatihah, ucapkan: **Aamiin**
 
 ## 12. Shalawat (Shalawat kepada Nabi)
 
-*Ditambahkan pada tasyahhud akhir setelah syahadat*
+_Ditambahkan pada tasyahhud akhir setelah syahadat_
 
 <p lang="ar">اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ</p>
 

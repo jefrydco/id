@@ -29,6 +29,7 @@ Saya melihat teman-teman saya di kampus mulai menulis artikel di [Medium](https:
 Omong-omong, saya tidak menyediakan bagian TLDR karena saya pikir setiap bagian pada posting ini tidak terlalu panjang untuk dibaca. Tetapi jika Kamu berpikir artikel ini cukup panjang untuk Kamu. Kamu dapat melompat ke bagian yang ingin Kamu baca dengan menggunakan tautan ini di bawah:
 
 ## **Apa kerangka CSS yang akan saya gunakan?**
+
 Kembali ke topik. Dalam beberapa saat kemudian saya berpikir, kadang-kadang saya hanya ingin menulis kalimat pendek untuk mengekspresikan perasaan saya, dapatkah saya melakukannya di Medium? Mungkin, tapi saya pikir Medium bukan tempat untuk melakukan itu.
 
 Medium telah memiliki banyak pengguna. Pengalaman menulis di sana sangat bagus. Medium berfokus pada konten, banyak penulis hebat menulis di media.
@@ -40,11 +41,13 @@ Setelah pertimbangan panjang, saya memutuskan untuk membangun kembali blog saya 
 Ada tiga pilihan bagi saya mengenai kerangka kerja JS, yaitu jQuery, React dan Vue.
 
 ### jQuery
+
 Sejak blog pertama saya, saya mulai menggunakan jQuery sebagai perpustakaan JS utama saya. Satu-satunya hal yang saya lakukan untuk mulai menggunakan perpustakaan ini adalah mengimpor file JavaScript ke HTML secara langsung. Popularitas dan kesederhanaannya daripada vanilla JS telah terbukti.
 
 Selain itu, ada banyak plugin jQuery yang bisa saya pilih. Tapi sayangnya, popularitas jQuery mulai menurun dari waktu ke waktu, dengan munculnya Angular, React, dan Vue.
 
 ### React
+
 Pilihan kedua adalah React. Saya sudah mulai belajar React tetapi selalu mengalami kesulitan. Karena sifat React yang membiarkan komunitas membangun semuanya di atas React, hal tersebut membuat saya sulit untuk memilih plugin mana yang cocok untuk proyek saya.
 
 Jika tidak sulit, saya butuh waktu lama untuk memilih di antara banyak add-on yang tersedia. Dan saya setuju bahwa komunitas di balik React sangat besar. React didukung oleh Facebook, dengan sumber daya tak terbatas.
@@ -58,6 +61,7 @@ const element = <h1>Hello, world!</h1>;
 Itu ditulis langsung di dalam file JS. JS dan JSX juga dapat digabungkan satu sama lain seperti; looping di dalam JSX atau menyatakan variabel JS yang berisi JSX.
 
 ### Vue
+
 Pilihan terakhir adalah Vue. Teman saya, [Naufal Rabbani](https://github.com/bosnaufal) memperkenalkan saya untuk belajar Vue sekitar dua tahun lalu ketika saya masih di tahun pertama kuliah. Dia berkata bahwa jika saya ingin menjadi produktif dengan cepat, saya harus menggunakan Vue karena pembelajarannya mudah.
 
 Saya baru tahu jQuery saat itu. Seperti halnya jQuery, untuk mulai menggunakan Vue, saya hanya perlu mengimpor file JS-nya ke dalam HTML.
@@ -99,9 +103,11 @@ Jadi ya, Nuxt.js memang membuat saya lebih cepat untuk mengembangkan aplikasi Vu
 Blog ini juga didukung oleh Nuxt, Kamu dapat memeriksa kode sumber di repositori Github saya di sini, [jefrydco](https://github.com/jefrydco/jefrydco).
 
 ## Kerangka kerja/pustaka CSS apa yang akan saya gunakan?
+
 Untuk kerangka CSS, saya juga memiliki beberapa opsi untuk dipilih. Mereka adalah Bootstrap, Bulma, Vuetify, dan Tailwind.
 
 ### Bootstrap
+
 Saya sangat suka [Bootstrap](https://getbootstrap.com) sejak saya memulai blog pertama saya, ia memiliki banyak komponen yang dapat digunakan di situs saya. Saya tidak harus mencari banyak perpustakaan lain untuk kebutuhan ini dan itu.
 
 Lalu saya mulai berpikir, meskipun Bootstrap adalah paket lengkap untuk pengembangan frontend, Bootstrap akan berlebihan jika saya hanya perlu menggunakannya di situs saya.
@@ -113,11 +119,13 @@ Hal lain yang saya sesali jika saya menggunakan Bootstrap adalah ia bergantung p
 Namun masalah utama belum terpecahkan, Bootstrap dan kerangka JavaScript-nya memberi saya apa pun yang tidak saya butuhkan.
 
 ### Bulma
+
 [Bulma](https://bulma.io) mirip dengan Bootstrap tanpa fungsi JavaScript, pembuatnya menyatakan bahwa Bulma adalah _**environment agnostic**_. Hal tersebut berarti bahwa Bulma dapat berada di atas kerangka/pustaka JavaScript apa pun.
 
 Kerangka kerja CSS saya sebelumnya untuk blog ini menggunakan Bulma, dan untuk fitur interaktif, saya hanya menggunakan JavaScript biasa.
 
 ### Vuetify
+
 [Vuetify](https://vuetifyjs.com) juga cukup mirip dengan Bootstrap. Tapi khusus untuk Vue. Itu menggunakan [Desain Material](https://material.io/design) oleh Google.
 
 Vuetify telah menjadi kerangka CSS utama saya sejak saya belajar Vue. Saya juga menggunakannya untuk membangun situs web resmi Reblood dan proyek sederhana lainnya juga. Vuetify memecahkan masalah yang dimiliki Bootstrap dengan memecah kode komponennya pada masing-masing file.
@@ -131,6 +139,7 @@ Sekarang desain Material telah berubah, versi 2 hadir dengan sistem desain yang 
 Saat ini, Vuetify juga mengembangkan versi 2. Dan akan menggunakan sistem desain material terbaru.
 
 ### Tailwind
+
 Masalah yang saya miliki ketika saya menggunakan kerangka CSS adalah bahwa kerangka itu sendiri terlalu berlebihan untuk kebutuhan saya. Masalah kedua adalah tentang gaya. Saya hanya tidak ingin situs saya identik atau mirip dengan situs lain.
 
 [Tailwind](https://tailwindcss.com) dapat mengatasinya. Mereka memecahkan kedua masalah yang saya miliki. Tailwind tidak memiliki tema default, tidak ada komponen UI bawaan, tidak memiliki pilihan tentang situs yang saya bangun akan terlihat seperti apa. Jadi, bagaimana mungkin Tailwind melakukannya?
@@ -142,11 +151,12 @@ Bahkan jika ada sesuatu yang tidak tercakup oleh Tailwind. Fungsionalitas Tailwi
 Saya memilih Tailwind daripada beberapa opsi di atas. Tailwind memang memberikan cara agar saya dapat dengan mudah mengembangkan situs ini secara bebas.
 
 ## Bagaimana cara saya menata situs saya untuk mendapatkan pengalaman membaca yang terbaik?
+
 Saya tidak menampik bahwa Medium memiliki pengalaman membaca terbaik di antara situs-situs lain yang saya kenal. Jika saya membuka halaman Konten, saya hanya akan melihat tampilan yang sangat bersih dan artikel yang terpusat. Tidak ada gangguan di sana. Ukuran fontnya cukup besar dan mudah dibaca.
 
 Dan karena itu, banyak situs meminjam gaya Medium untuk mendapatkan pengalaman membaca setingkat Medium. Saya juga mulai mendesain halaman konten dengan pengalaman seperti itu.
 
-Mulai dari jenis font, saya memilih [Merriweather Sans](https://fonts.google.com/specimen/Merriweather/) untuk teks biasa dan [Bitter](https://fonts.google.com/specimen/Bitter/ ) untuk judul.
+Mulai dari jenis font, saya memilih [Merriweather Sans](https://fonts.google.com/specimen/Merriweather/) untuk teks biasa dan [Bitter](https://fonts.google.com/specimen/Bitter/) untuk judul.
 
 Google Fonts menyoroti Merriweather Sans sebagai [Superfamilies](https://fonts.google.com/featured/Superfamilies) dan Bitter sebagai [Headline-Worthy Serifs](https://fonts.google.com/featured/Headline-Worthy+Serif).
 
@@ -161,6 +171,7 @@ Untuk halaman lain situs ini, saya buat sesederhana mungkin. Beranda hanya beris
 Saya juga memberikan opsi pembaca untuk memilih apakah mereka ingin membaca dalam mode terang atau mode gelap. Kamu dapat mengganti tombol di kanan atas setiap halaman.
 
 ## Penutup
+
 Pada bagian ini, saya telah menjawab 3 dari 8 pertanyaan tentang siklus membangun kembali blog saya.
 
 Saya menggunakan Nuxt.js sebagai alat utama, alasan utamanya adalah fitur rendering sisi servernya. Itu benar-benar membantu membuat blog saya lebih ringan dan SEO friendly.

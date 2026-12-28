@@ -61,7 +61,7 @@ Nuxt.js is a framework built on top of Vue.js. To get more understanding of why 
 ### SPA (Single Page Application)
 
 Basically all web built using [Vue.js](https://vuejs.org), [React.js](https://reactjs.org), [Svelte](https://svelte.dev) or [Angular](https://angular.io) will be a SPA (Single Page Application). It means we only load one file. Any interaction that happens will only load the needed data. The pros of using SPA compared to MPA (Multiple Page Application) is we don't need to wait for the page to reload in order to interact and navigate with the app.
- 
+
 Let say we open [https://jefrydco.id/blog](https://jefrydco.id/blog). Then we click one of the posts. On top of the page will be a progress bar that indicate the page is getting the necessary data. After the data is loaded, the page will change automatically to the post we mean.
 
 SPA will boost user experience. Loading the necessary data is faster than reloading the full page. Even, there is a mechanism to load the needed data before the user clicks the link. So that when the user really clicks that link, they will get an instant response.
@@ -122,7 +122,7 @@ From the animation above we can conclude that the only limitation to using Tailw
 
 After all well prepared, the last thing to make our blog can be accessed by other people is making it online. There are many hosting service providers we can use. Start from the paid one until the free. And Netlify is one kind of free hosting service with some condition.
 
-So what is the benefit of using Netlify? 🤔 
+So what is the benefit of using Netlify? 🤔
 
 To answer that question, I might need to ask a question. My friends here do know about the repository, right? If not, imagine a repository is a place for storing our code on the internet and has all of the changes we already made.
 
@@ -140,9 +140,10 @@ In my opinion, a combination of Nuxt.js, Tailwind CSS and Netlify is suitable fo
 
 At the end of the day, all of the tools I mentioned above is just a tool to help us reach our purpose. So any tool You use, if it can make you closer to your purpose, go with them maximally.
 
-Anyway, thanks for reading, hope you enjoy! 🙌 
+Anyway, thanks for reading, hope you enjoy! 🙌
 
 ## References
+
 - [Markdown](https://www.markdownguide.org/)
 - [Nuxt.js](https://nuxtjs.org)
 - [Tailwind CSS](https://tailwindcss.com)

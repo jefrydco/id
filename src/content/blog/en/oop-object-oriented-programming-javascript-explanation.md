@@ -735,7 +735,7 @@ cat
 
 But if we take a look more closely, the `cat` object has a hidden object called `__proto__`. It contains 3 other objects, the first one is `eat` method, the second one is `constructor` and the last one is `__proto__` points to `Object` class prototype.
 
-![__proto__ JavaScript](../../../assets/blog/2020-01-01-proto-javascript-by-jefrydco.png)
+![**proto** JavaScript](../../../assets/blog/2020-01-01-proto-javascript-by-jefrydco.png)
 
 Although `eat` method is located inside `__proto__`, we can access it directly.
 

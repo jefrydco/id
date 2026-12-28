@@ -135,7 +135,7 @@ colliding group is in the working tree:
   'tools/memory-model/litmus-tests/Z6.0+pooncelock+pooncelock+pombonce.litmus'
 ```
 
-Proses _clone_ selesai, namun di bagian akhir git memberi peringatan panjang: *"the following paths have collided (e.g. case-sensitive paths on a case-insensitive filesystem) and only one from the same colliding group is in the working tree"*.
+Proses _clone_ selesai, namun di bagian akhir git memberi peringatan panjang: _"the following paths have collided (e.g. case-sensitive paths on a case-insensitive filesystem) and only one from the same colliding group is in the working tree"_.
 
 Kernel memiliki _file-file_ yang namanya hanya berbeda pada kapitalisasinya. Perhatikan daftar pada peringatan tersebut. `xt_CONNMARK.h` dan `xt_connmark.h` berada di direktori yang sama. Begitu juga dengan `xt_DSCP.h` dan `xt_dscp.h`. Perbedaan antara setiap pasangan _file_ tersebut hanyalah kapitalisasinya. Di Linux, keduanya adalah dua _file_ yang berbeda. Di APFS[^apfs] macOS, yang bersifat _case-insensitive_ secara _default_, keduanya dianggap sebagai _file_ yang sama. Hanya satu _file_ dari setiap pasangan yang bertabrakan tersebut yang akhirnya tersimpan di _disk_.
 

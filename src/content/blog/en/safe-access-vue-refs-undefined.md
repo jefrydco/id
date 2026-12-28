@@ -35,7 +35,7 @@ Let say we want to make the input focused programmatically. We can do that by ca
 
 The problem is, sometimes we **can't get the access to the corresponding input refs** we want. Because `ref` itself is **created as a result of the render function**. More about this explanation, you can learn more on [Ref API - Vue.js](https://vuejs.org/v2/api/#ref).
 
-Before jump into the next section, let's refresh our understanding about the `ref` and `$refs` a little bit. 
+Before jump into the next section, let's refresh our understanding about the `ref` and `$refs` a little bit.
 
 `ref` is an HTML attribute or component props. Its value will be the name of the reference. On the other hands, `$refs` is an instance property. We can access the reference name we already declared using `ref` from this property.
 

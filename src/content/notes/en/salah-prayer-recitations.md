@@ -59,6 +59,7 @@ Simply intend in your heart which prayer you are performing (Fajr, Dhuhr, Asr, M
 <p lang="ar">الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ﴿٢﴾ الرَّحْمٰنِ الرَّحِيمِ ﴿٣﴾ مَالِكِ يَوْمِ الدِّينِ ﴿٤﴾ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴿٥﴾ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ﴿٦﴾ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ ﴿٧﴾</p>
 
 **Transliteration:**
+
 1. Alhamdu lillaahi rabbil-'aalamiin
 2. Ar-rahmaanir-rahiim
 3. Maaliki yawmid-diin
@@ -67,6 +68,7 @@ Simply intend in your heart which prayer you are performing (Fajr, Dhuhr, Asr, M
 6. Siraatal-ladziina an'amta 'alaihim ghairil-maghdhuubi 'alaihim wa ladh-dhaalliin
 
 **Translation:**
+
 1. All praise is for Allah—Lord of all worlds,
 2. the Most Compassionate, Most Merciful,
 3. Master of the Day of Judgment.
@@ -84,7 +86,7 @@ After Al-Fatihah, say: **Aamiin**
 
 **Translation:** Glorious is my Lord, the Magnificent.
 
-*Recite 3 times (minimum)*
+_Recite 3 times (minimum)_
 
 **Source:** [Jami' At-Tirmidhi 262](https://sunnah.com/tirmidhi:262), from Hudhaifah. Classified as Hasan Sahih.
 
@@ -116,7 +118,7 @@ After Al-Fatihah, say: **Aamiin**
 
 **Translation:** Glorious is my Lord, the Most High.
 
-*Recite 3 times (minimum)*
+_Recite 3 times (minimum)_
 
 **Source:** [Jami' At-Tirmidhi 262](https://sunnah.com/tirmidhi:262), from Hudhaifah. Classified as Hasan Sahih.
 
@@ -142,7 +144,7 @@ After Al-Fatihah, say: **Aamiin**
 
 ## 12. Shalawat (Blessings upon the Prophet)
 
-*Added in the final tashahhud after the testimony*
+_Added in the final tashahhud after the testimony_
 
 <p lang="ar">اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ</p>
 

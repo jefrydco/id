@@ -20,6 +20,7 @@ tags:
 I have got the answer about which JavaScript framework as the main tool, CSS framework I use and have a thought about the style. Then I'll answer the next 5 questions.
 
 ## Where should I host my blog?
+
 I have a dilemma when I choose where should I host my blog. Because my blog is designed to be server-side rendering.
 
 I should run it on the node.js environment. The problem is which one is the best. Not the best as a feature only but also the best fit in my wallet as well.
@@ -27,7 +28,8 @@ I should run it on the node.js environment. The problem is which one is the best
 There are several choices I spot, I can host it on Google Cloud Platform in App Engine or Compute Engine, on Amazon Web Service in EC2 or Elastic Bean, and the last one is on Heroku.
 
 ### Google App Engine or Compute Engine
-I have tried to deploy a simple app on GCP both on App Engine and Compute Engine. They are all great in running the application. 
+
+I have tried to deploy a simple app on GCP both on App Engine and Compute Engine. They are all great in running the application.
 
 Compute Engine has more control because of it basically a virtual private server so I can access it using SSH. The problem with Compute Engine is that I should deal with configuring docker environment, nginx and so on.
 
@@ -42,6 +44,7 @@ Markdown file can't be loaded through [Webpack Loader](https://webpack.js.org/lo
 I know the feed isn't a priority that much, but I like my blog has a complete feature to my reader, so why not?
 
 ### Amazon Web Service EC2 or Elastic Beanstalk
+
 Like what I did in App Engine and Compute Engine. I have tried to deploy a simple app in EC2 and Elastic Beanstalk as well.
 
 What I experience when I tried to do the same thing on AWS is worst than I experience in GCP, especially in Elastic Beanstalk. But the experiencing with EC2 is same as on Compute Engine.
@@ -57,6 +60,7 @@ At first, I can configure Code Build successfully but for Code Pipeline, I don't
 I search through many developer forums and they suggest me to configure in IAM page. But as I guest, it's very overwhelming confusing. There are many rules for many things. I just can't grasp them all. So I give up with Amazon Web Service.
 
 ### Heroku
+
 The last option is [Heroku](https://www.heroku.com). Heroku services are similar to App Engine in GCP or Elastic Beanstalk in AWS but more simple.
 
 Heroku also provides [continuous integration/continuous delivery](https://medium.com/@nirespire/what-is-cicd-concepts-in-continuous-integration-and-deployment-4fe3f6625007). It means, the developer should only focus on coding.
@@ -72,11 +76,13 @@ I really like how that CI/CD worked. I even don't think any more about the pain 
 For now on, I'll use Heroku to host this blog. Perhaps at some point, I'll reconsider Heroku alternative if the price is rising.
 
 ## How I config my blog to get up and running well?
+
 I bought this domain from [Dewaweb](https://www.dewaweb.com) and I have hosted this blog on that hosting provider for about 2 years. I satisfied with its service. The problem is, I use shared hosting which can runs PHP only.
 
 The second problem is Heroku can't provide a way to connect the root domain like `jefrydco.id` into their service. Heroku can only accept subdomain, `www.jefrydco.id` for instance. But I don't want my blog to start with www. So I figure out how to remove that.
 
 ### Searching for a suitable DNS provider
+
 I came up with the solution of pointing the root domain into another subdomain. Sadly, Dewaweb can't do that. So I decided to search for another DNS provider. And I found [Cloudflare](https://www.cloudflare.com).
 
 **Cloudflare provides a way to remove www from the custom domain in Heroku**. It is called [CNAME Flattening](https://support.cloudflare.com/hc/en-us/articles/200169056-Understand-and-configure-CNAME-Flattening).
@@ -94,6 +100,7 @@ If not, Cloudflare will request my blog data from my server and cached it. After
 By using CDN, it doesn't require to retrieve the data from my server. And it is very helpful to reduce the bandwidth usage of my server.
 
 ### Setting up Heroku for automatic deployment from Github
+
 Actually, Heroku has 2 options for deployment, they are CI/CD and Github Integration. The difference between them is that **CI/CD requires several test case to be passed** before Heroku release my commit to production.
 
 In compared to CI/CD, **Github Integration doesn't need any test case**, Heroku only waits my repo if there is a new commit. It triggered the build process. if it successful, it will automatically be released to production.
@@ -103,23 +110,26 @@ I prefer to use Github Integration because it's simpler. It doesn't require any 
 Furthermore, Github Integration in Heroku has been documented here, [GitHub Integration (Heroku GitHub Deploys)](https://devcenter.heroku.com/articles/github-integration).
 
 ## How I optimize my blog to be as fast as possible?
+
 A page optimization for this blog is divided into 2 things. The first thing is done by Cloudflare and the second one is done by myself.
 
 ### Page Optimization by Cloudflare
+
 Cloudflare has several services that can be used to optimize my blog. The first one is called auto-minification, the idea is that each HTML, CSS and JavaScript of my blog is minified by Cloudflare server.
 
-The second one is enabling HTTP compression using  [Brotli](https://brotli.org/) algorithm.
+The second one is enabling HTTP compression using [Brotli](https://brotli.org/) algorithm.
 
 The next one is [Rocket Loader](https://support.cloudflare.com/hc/en-us/articles/200168056-What-does-Rocket-Loader-do-). Rocket Loader will prioritise the blog's content (text, images, fonts etc) by deferring the loading of all of the JavaScript until after rendering.
 
 Actually, there are still other Cloudflare's services to speed up my blog. But they are all in the paid plan.
 
 ### Page optimization by myself
+
 I use several Nuxt.js modules to speed up this blog.
 
 Loading font sometimes makes page rendering blocked. To overcome that problem, the first Nuxt.js module I use is [nuxt-webfontloader](https://github.com/Developmint/nuxt-webfontloader). Webfontloader is a JavaScript library to load font asynchronously from Google Fonts.
 
-The second one is [nuxt-purgecss](https://github.com/Developmint/nuxt-purgecss), this module removes unnecessary CSS that I don't use on each page.  Purge CSS works very well with Tailwind.
+The second one is [nuxt-purgecss](https://github.com/Developmint/nuxt-purgecss), this module removes unnecessary CSS that I don't use on each page. Purge CSS works very well with Tailwind.
 
 Two of the modules above is created by [Alexander Lichter](https://twitter.com/TheAlexLichter). He is one of the core team of Nuxt.js. He often writes articles about Vue.js and Nuxt.js tips on his blog. You can check out his blog here, [blog.Lichter.io](https://blog.lichter.io/).
 
@@ -156,6 +166,7 @@ The point from that code snippet is that there is a lot of image URL but they ar
 The last module I use is [Nuxt PWA](https://pwa.nuxtjs.org/). **PWA will boost page speed load by enabling cache in the browser side**.
 
 ## How I make my blog passed Google Web Speed test?
+
 The good thing when using Nuxt.js is the blog will be faster because of the universal application mode. It combines server-side rendering and single page application.
 
 Server-side rendering means that the HTML and CSS are generated on the server side. After the page is sent to the browser, it will act as a single page application.
@@ -171,16 +182,18 @@ Server-side rendering can overcome that problem by sending HTML and CSS first. T
 Besides getting benefit from Nuxt.js, Cloudflare also helps much to get a better score in Google Web Speed test.
 
 ## How I get my blog as SEO as possible?
+
 SEO is a mystery. No one knows what Google thinks of our blog. But for this time, Google always encourages to create good content, make the blog as faster as possible, and enhance user accessibility. And let Google does the rest.
 
 Besides doing that, I also try to use good structure data for my blog. I use [JSON-LD](https://json-ld.org/) to help Google knows my blog better. Structured data is a standardized format for providing information about a page and classifying the page content.
 
 ## Close Though
+
 I end up choosing Heroku to host this blog But Heroku only accepts subdomain. I should find DNS provider that can map the root domain using CNAME record Heroku provides. I found Cloudflare to do that functionality.
 
-Cloudflare also helps me to optimize this blog very well. It can compress the HTTP response as gzip or brotli. 
+Cloudflare also helps me to optimize this blog very well. It can compress the HTTP response as gzip or brotli.
 
-Cloudflare caches this blog in their own server. After the user requests this blog for the first time, it won't touch my server directly anymore. 
+Cloudflare caches this blog in their own server. After the user requests this blog for the first time, it won't touch my server directly anymore.
 
 Besides that, I also use PWA module for Nuxt.js. It helps this blog to be cached on the client side.
 
