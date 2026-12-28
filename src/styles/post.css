@@ -15,10 +15,6 @@
 	margin-bottom: 2.5em;
 }
 
-.prose .title h1 {
-	margin: 0 0 0.375rem 0;
-}
-
 .prose h1,
 .prose h2,
 .prose h3,
@@ -33,6 +29,10 @@
 .prose h1 {
 	font-size: var(--heading-1);
 	margin: 0 0 0.89em 0;
+}
+
+.prose .title h1 {
+	margin: 0 0 0.375rem 0;
 }
 
 .prose h2 {
@@ -69,12 +69,6 @@
 	transition: opacity 0.2s ease-out;
 }
 
-.prose h1:hover .heading-anchor,
-.prose h2:hover .heading-anchor,
-.prose h3:hover .heading-anchor,
-.prose h4:hover .heading-anchor,
-.prose h5:hover .heading-anchor,
-.prose h6:hover .heading-anchor,
 .prose .heading-anchor:focus {
 	opacity: 1;
 }
@@ -88,6 +82,15 @@
 	outline: 2px solid var(--focus);
 	outline-offset: 2px;
 	border-radius: 0.125rem;
+}
+
+.prose h1:hover .heading-anchor,
+.prose h2:hover .heading-anchor,
+.prose h3:hover .heading-anchor,
+.prose h4:hover .heading-anchor,
+.prose h5:hover .heading-anchor,
+.prose h6:hover .heading-anchor {
+	opacity: 1;
 }
 
 .prose .heading-anchor-icon {
@@ -123,6 +126,20 @@
 	text-decoration: underline;
 	text-decoration-color: var(--text-tertiary);
 	transition: text-decoration-color 0.2s ease-out;
+}
+
+/* Subscript and superscript */
+.prose sup,
+.prose sub,
+.prose sup a {
+	margin: 0 0.125em;
+	font-size: 0.875em;
+	line-height: 1;
+}
+
+mjx-container[jax="SVG"] svg a {
+	fill: blue;
+	stroke: blue;
 }
 
 .prose a:visited {
@@ -182,6 +199,11 @@
 	text-align: left;
 }
 
+.prose th {
+	background: var(--astro-code-background);
+	font-weight: var(--font-weight-bold);
+}
+
 .prose th:last-child,
 .prose td:last-child {
 	border-right: none;
@@ -189,11 +211,6 @@
 
 .prose tr:last-child td {
 	border-bottom: none;
-}
-
-.prose th {
-	background: var(--astro-code-background);
-	font-weight: var(--font-weight-bold);
 }
 
 /* Images */
@@ -292,6 +309,10 @@
 	margin: 0;
 }
 
+.prose cite {
+	font-style: normal;
+}
+
 .prose blockquote cite {
 	display: inline-block;
 	margin-top: 0.5em;
@@ -316,10 +337,6 @@
 	position: relative;
 	padding-left: 0.5rem;
 	margin-bottom: 0.5em;
-}
-
-.prose ul li:last-child {
-	margin-bottom: 0;
 }
 
 .prose ul li > ul {
@@ -351,6 +368,10 @@
 	position: relative;
 	padding-left: 0.25rem;
 	margin-bottom: 0.5em;
+}
+
+.prose ul li:last-child {
+	margin-bottom: 0;
 }
 
 .prose ol li:last-child {
@@ -436,25 +457,9 @@
 	opacity: 0.55;
 }
 
-.prose ul.contains-task-list li.task-list-item input[type="checkbox"] + * {
-	display: inline;
-	margin-left: 0;
-	line-height: 1.75;
-	white-space: nowrap;
-}
-
 /* .prose ul.contains-task-list li.task-list-item:has(input[type='checkbox']:checked) {
   text-decoration: line-through;
 } */
-
-/* Subscript and superscript */
-.prose sup,
-.prose sub,
-.prose sup a {
-	margin: 0 0.125em;
-	font-size: 0.875em;
-	line-height: 1;
-}
 
 /* Horizontal rule */
 .prose hr {
@@ -515,10 +520,6 @@
 	width: 4rem;
 	height: 1px;
 	background-color: var(--border);
-}
-
-.prose cite {
-	font-style: normal;
 }
 
 /* Footnote references */
@@ -596,6 +597,13 @@
 	font-size: var(--font-size-s);
 }
 
+.prose ul.contains-task-list li.task-list-item input[type="checkbox"] + * {
+	display: inline;
+	margin-left: 0;
+	line-height: 1.75;
+	white-space: nowrap;
+}
+
 /* MathJax Math Rendering */
 
 mjx-assistive-mml {
@@ -620,11 +628,6 @@ mjx-container[jax="SVG"] svg {
 	overflow: visible;
 	min-height: 1px;
 	min-width: 1px;
-}
-
-mjx-container[jax="SVG"] svg a {
-	fill: blue;
-	stroke: blue;
 }
 
 mjx-container[jax="SVG"] > svg {
@@ -940,6 +943,15 @@ mjx-container[jax="SVG"] > svg {
 	position: relative;
 }
 
+.prose pre .twoslash-completion-list {
+	width: 240px;
+	font-size: 0.8rem;
+	padding: 4px;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
 .prose pre .twoslash-completion-cursor .twoslash-completion-list {
 	user-select: none;
 	position: absolute;
@@ -952,15 +964,6 @@ mjx-container[jax="SVG"] > svg {
 	box-shadow: var(--twoslash-popup-shadow);
 	background: var(--twoslash-popup-bg);
 	border: 1px solid var(--twoslash-border-color);
-}
-
-.prose pre .twoslash-completion-list {
-	width: 240px;
-	font-size: 0.8rem;
-	padding: 4px;
-	display: flex;
-	flex-direction: column;
-	gap: 4px;
 }
 
 .prose pre .twoslash-completion-list:hover {
