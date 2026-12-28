@@ -166,6 +166,7 @@ export default defineConfig({
 		playformInline({
 			Beasties: {
 				allowRules: [/\[data-theme=(dark|reading)\]/],
+				pruneSource: false,
 			},
 		}),
 		mdx(),
