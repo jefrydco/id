@@ -141,10 +141,10 @@ importers:
         version: 0.1.4(@astrojs/markdown-remark@7.4.0(supports-color@8.1.1))(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
       '@sentry/astro':
         specifier: ^11.29.0
-        version: 11.29.0(@cloudflare/workers-types@5.20261210.1)(astro@7.5.3(@astrojs/markdown-remark@7.4.0(supports-color@8.1.1))(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(rollup@4.63.1)(wrangler@4.177.0(@types/node@26.4.0))
+        version: 11.29.0(@cloudflare/workers-types@5.20261210.1)(astro@7.5.3(@astrojs/markdown-remark@7.4.0(supports-color@8.1.1))(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(rollup@4.63.1)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(wrangler@4.177.0(@types/node@26.4.0))
       '@sentry/cloudflare':
         specifier: ^11.29.0
-        version: 11.29.0(@cloudflare/workers-types@5.20261210.1)(rollup@4.63.1)(wrangler@4.177.0(@types/node@26.4.0))
+        version: 11.29.0(@cloudflare/workers-types@5.20261210.1)(rollup@4.63.1)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(wrangler@4.177.0(@types/node@26.4.0))
       '@shikijs/twoslash':
         specifier: ^4.8.2
         version: 4.8.2(supports-color@8.1.1)(typescript@6.0.3)
@@ -238,7 +238,7 @@ importers:
         version: 2.0.0(@types/node@26.4.0)
       '@vite-pwa/astro':
         specifier: ^2.0.5
-        version: 2.0.5(patch_hash=5e07c95fb4dd70472a3b2fb94b25d382a1520c3685b5277263b40f06999777fe)(@vite-pwa/assets-generator@2.0.0(@types/node@26.4.0))(astro@7.5.3(@astrojs/markdown-remark@7.4.0(supports-color@8.1.1))(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)
+        version: 2.0.5(patch_hash=5e07c95fb4dd70472a3b2fb94b25d382a1520c3685b5277263b40f06999777fe)(@vite-pwa/assets-generator@2.0.0(@types/node@26.4.0))(astro@7.5.3(@astrojs/markdown-remark@7.4.0(supports-color@8.1.1))(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       '@vite-pwa/workbox-swkit':
         specifier: ^8.0.15
         version: 8.0.15
@@ -3991,8 +3991,8 @@ packages:
   vfile-location@5.0.3:
     resolution: {integrity: sha512-5yXvWDEgqeiYiBe1lbxYF7UMAIm/IcopxMHrMQDq3nvKcjPKIhZklUKL+AE7J7uApI4kwe2snsK+eI6UTj9EHg==}
 
-  vfile-message@4.0.3:
-    resolution: {integrity: sha512-QTHzsGd1EhbZs4AsQ20JX1rC3cOlt/IWJruk893DfLRr57lcnOeMaWG4K0JrRta4mIJZKth2Au3mM3u03/JWKw==}
+  vfile-message@4.0.4:
+    resolution: {integrity: sha512-66ycRswIkNmHH9PHku7ADtv5RVwgIrOcuv3J8Svz6h4qgGRrKVa+9/neuKyJZUXyOpYwLTvS+whZ4R2urHHgQg==}
 
   vfile@6.0.3:
     resolution: {integrity: sha512-KzIbH/9tXat2u30jf+smMwFCsno4wHVdNmzFyL+T/L3UGqqk6JKfVqOFOZEpZSHADH1k40ab6NUIXZq422ov3Q==}
@@ -5372,11 +5372,11 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.63.1':
     optional: true
 
-  '@sentry/astro@11.29.0(@cloudflare/workers-types@5.20261210.1)(astro@7.5.3(@astrojs/markdown-remark@7.4.0(supports-color@8.1.1))(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(rollup@4.63.1)(wrangler@4.177.0(@types/node@26.4.0))':
+  '@sentry/astro@11.29.0(@cloudflare/workers-types@5.20261210.1)(astro@7.5.3(@astrojs/markdown-remark@7.4.0(supports-color@8.1.1))(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(rollup@4.63.1)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(wrangler@4.177.0(@types/node@26.4.0))':
     dependencies:
       '@sentry/browser': 11.29.0
       '@sentry/bundler-plugins': 11.29.0(rollup@4.63.1)
-      '@sentry/cloudflare': 11.29.0(@cloudflare/workers-types@5.20261210.1)(rollup@4.63.1)(wrangler@4.177.0(@types/node@26.4.0))
+      '@sentry/cloudflare': 11.29.0(@cloudflare/workers-types@5.20261210.1)(rollup@4.63.1)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(wrangler@4.177.0(@types/node@26.4.0))
       '@sentry/conventions': 0.38.0
       '@sentry/core': 11.29.0
       '@sentry/node': 11.29.0(rollup@4.63.1)
@@ -5416,7 +5416,7 @@ snapshots:
     optionalDependencies:
       rollup: 4.63.1
 
-  '@sentry/cloudflare@11.29.0(@cloudflare/workers-types@5.20261210.1)(rollup@4.63.1)(wrangler@4.177.0(@types/node@26.4.0))':
+  '@sentry/cloudflare@11.29.0(@cloudflare/workers-types@5.20261210.1)(rollup@4.63.1)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(wrangler@4.177.0(@types/node@26.4.0))':
     dependencies:
       '@opentelemetry/api': 1.9.1
       '@sentry/bundler-plugins': 11.29.0(rollup@4.63.1)
@@ -5427,6 +5427,7 @@ snapshots:
       magic-string: 0.30.21
     optionalDependencies:
       '@cloudflare/workers-types': 5.20261210.1
+      vite: 8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
       wrangler: 4.177.0(@types/node@26.4.0)
     transitivePeerDependencies:
       - rollup
@@ -5690,14 +5691,15 @@ snapshots:
 
   '@ungap/structured-clone@1.4.0': {}
 
-  '@unplugin-pwa/core@0.0.10(@vite-pwa/assets-generator@2.0.0(@types/node@26.4.0))(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)':
+  '@unplugin-pwa/core@0.0.10(@vite-pwa/assets-generator@2.0.0(@types/node@26.4.0))(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
-      '@vite-pwa/workbox-build': 8.0.15(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)
+      '@vite-pwa/workbox-build': 8.0.15(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       '@vite-pwa/workbox-window': 8.0.15
       hookable: 6.1.2
     optionalDependencies:
       '@vite-pwa/assets-generator': 2.0.0(@types/node@26.4.0)
       rolldown: 1.6.0
+      vite: 8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@rspack/core'
       - magicast
@@ -5706,18 +5708,19 @@ snapshots:
 
   '@unplugin-pwa/inspector@0.0.10': {}
 
-  '@unplugin-pwa/vite@0.0.10(@vite-pwa/assets-generator@2.0.0(@types/node@26.4.0))(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)':
+  '@unplugin-pwa/vite@0.0.10(@vite-pwa/assets-generator@2.0.0(@types/node@26.4.0))(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      '@unplugin-pwa/core': 0.0.10(@vite-pwa/assets-generator@2.0.0(@types/node@26.4.0))(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)
+      '@unplugin-pwa/core': 0.0.10(@vite-pwa/assets-generator@2.0.0(@types/node@26.4.0))(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       '@unplugin-pwa/inspector': 0.0.10
-      '@vite-pwa/workbox-build': 8.0.15(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)
+      '@vite-pwa/workbox-build': 8.0.15(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       '@vite-pwa/workbox-swkit': 8.0.15
       '@vite-pwa/workbox-window': 8.0.15
     optionalDependencies:
       '@vite-pwa/assets-generator': 2.0.0(@types/node@26.4.0)
       magicast: 0.5.5
       rolldown: 1.6.0
+      vite: 8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@rspack/core'
       - typescript
@@ -5734,12 +5737,12 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@vite-pwa/astro@2.0.5(patch_hash=5e07c95fb4dd70472a3b2fb94b25d382a1520c3685b5277263b40f06999777fe)(@vite-pwa/assets-generator@2.0.0(@types/node@26.4.0))(astro@7.5.3(@astrojs/markdown-remark@7.4.0(supports-color@8.1.1))(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)':
+  '@vite-pwa/astro@2.0.5(patch_hash=5e07c95fb4dd70472a3b2fb94b25d382a1520c3685b5277263b40f06999777fe)(@vite-pwa/assets-generator@2.0.0(@types/node@26.4.0))(astro@7.5.3(@astrojs/markdown-remark@7.4.0(supports-color@8.1.1))(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
-      '@unplugin-pwa/core': 0.0.10(@vite-pwa/assets-generator@2.0.0(@types/node@26.4.0))(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)
+      '@unplugin-pwa/core': 0.0.10(@vite-pwa/assets-generator@2.0.0(@types/node@26.4.0))(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       '@unplugin-pwa/inspector': 0.0.10
-      '@unplugin-pwa/vite': 0.0.10(@vite-pwa/assets-generator@2.0.0(@types/node@26.4.0))(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)
-      '@vite-pwa/workbox-build': 8.0.15(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)
+      '@unplugin-pwa/vite': 0.0.10(@vite-pwa/assets-generator@2.0.0(@types/node@26.4.0))(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@vite-pwa/workbox-build': 8.0.15(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       '@vite-pwa/workbox-swkit': 8.0.15
       '@vite-pwa/workbox-window': 8.0.15
       astro: 7.5.3(@astrojs/markdown-remark@7.4.0(supports-color@8.1.1))(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
@@ -5753,7 +5756,7 @@ snapshots:
       - vite
       - webpack
 
-  '@vite-pwa/workbox-build@8.0.15(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)':
+  '@vite-pwa/workbox-build@8.0.15(magicast@0.5.5)(rolldown@1.6.0)(typescript@6.0.3)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@vite-pwa/workbox-swkit': 8.0.15
@@ -5767,6 +5770,7 @@ snapshots:
     optionalDependencies:
       magicast: 0.5.5
       rolldown: 1.6.0
+      vite: 8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
     transitivePeerDependencies:
       - typescript
 
@@ -6186,7 +6190,7 @@ snapshots:
       '@types/estree-jsx': 1.0.5
       acorn: 8.19.0
       esast-util-from-estree: 2.0.0
-      vfile-message: 4.0.3
+      vfile-message: 4.0.4
 
   esbuild@0.28.2:
     optionalDependencies:
@@ -6390,7 +6394,7 @@ snapshots:
       hast-util-from-parse5: 8.0.3
       parse5: 8.1.1
       vfile: 6.0.3
-      vfile-message: 4.0.3
+      vfile-message: 4.0.4
 
   hast-util-from-parse5@8.0.3:
     dependencies:
@@ -6496,7 +6500,7 @@ snapshots:
       space-separated-tokens: 2.0.2
       style-to-js: 1.1.21
       unist-util-position: 5.0.0
-      vfile-message: 4.0.3
+      vfile-message: 4.0.4
     transitivePeerDependencies:
       - supports-color
 
@@ -6887,7 +6891,7 @@ snapshots:
       parse-entities: 4.0.2
       stringify-entities: 4.0.4
       unist-util-stringify-position: 4.0.0
-      vfile-message: 4.0.3
+      vfile-message: 4.0.4
     transitivePeerDependencies:
       - supports-color
 
@@ -7115,7 +7119,7 @@ snapshots:
       micromark-util-events-to-acorn: 2.0.3
       micromark-util-symbol: 2.0.1
       micromark-util-types: 2.0.3
-      vfile-message: 4.0.3
+      vfile-message: 4.0.4
 
   micromark-extension-mdx-md@2.0.0:
     dependencies:
@@ -7131,7 +7135,7 @@ snapshots:
       micromark-util-symbol: 2.0.1
       micromark-util-types: 2.0.3
       unist-util-position-from-estree: 2.0.0
-      vfile-message: 4.0.3
+      vfile-message: 4.0.4
 
   micromark-extension-mdxjs@3.0.0:
     dependencies:
@@ -7167,7 +7171,7 @@ snapshots:
       micromark-util-symbol: 2.0.1
       micromark-util-types: 2.0.3
       unist-util-position-from-estree: 2.0.0
-      vfile-message: 4.0.3
+      vfile-message: 4.0.4
 
   micromark-factory-space@2.1.0:
     dependencies:
@@ -7233,7 +7237,7 @@ snapshots:
       estree-util-visit: 2.0.0
       micromark-util-symbol: 2.0.1
       micromark-util-types: 2.0.3
-      vfile-message: 4.0.3
+      vfile-message: 4.0.4
 
   micromark-util-html-tag-name@2.0.1: {}
 
@@ -8199,7 +8203,7 @@ snapshots:
       '@types/unist': 3.0.3
       vfile: 6.0.3
 
-  vfile-message@4.0.3:
+  vfile-message@4.0.4:
     dependencies:
       '@types/unist': 3.0.3
       unist-util-stringify-position: 4.0.0
@@ -8207,7 +8211,7 @@ snapshots:
   vfile@6.0.3:
     dependencies:
       '@types/unist': 3.0.3
-      vfile-message: 4.0.3
+      vfile-message: 4.0.4
 
   vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1):
     dependencies:
