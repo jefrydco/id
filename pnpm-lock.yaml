@@ -141,10 +141,10 @@ importers:
         version: 0.1.4(@astrojs/markdown-remark@7.4.0(supports-color@8.1.1))(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
       '@sentry/astro':
         specifier: ^11.29.0
-        version: 11.29.0(@cloudflare/workers-types@5.20261210.1)(astro@7.5.4(@astrojs/markdown-remark@7.4.0(supports-color@8.1.1))(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(rollup@4.63.1)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(wrangler@4.177.0(@types/node@26.4.0))
+        version: 11.29.0(@cloudflare/workers-types@5.20261217.1)(astro@7.5.4(@astrojs/markdown-remark@7.4.0(supports-color@8.1.1))(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(rollup@4.63.1)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(wrangler@4.177.0(@types/node@26.4.0))
       '@sentry/cloudflare':
         specifier: ^11.29.0
-        version: 11.29.0(@cloudflare/workers-types@5.20261210.1)(rollup@4.63.1)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(wrangler@4.177.0(@types/node@26.4.0))
+        version: 11.29.0(@cloudflare/workers-types@5.20261217.1)(rollup@4.63.1)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(wrangler@4.177.0(@types/node@26.4.0))
       '@shikijs/twoslash':
         specifier: ^4.8.3
         version: 4.8.3(supports-color@8.1.1)(typescript@6.0.3)
@@ -629,9 +629,6 @@ packages:
     engines: {node: '>=16'}
     cpu: [x64]
     os: [win32]
-
-  '@cloudflare/workers-types@5.20261210.1':
-    resolution: {integrity: sha512-Vd0mQBI15mjxeXNt8Md6pALkdVQmVoMzN96TEFQscaku8O//kbYFBQI9KDLMPFNZs2sEFutGhwWgYiS0sfgsGg==}
 
   '@cloudflare/workers-types@5.20261217.1':
     resolution: {integrity: sha512-0Mav2trcrOoKasQhMZ23WjvmwMMRGfM2obbKsn24dWEq6i/75pZHy/4qNLkqrPQZjNG1N02o3zZokwbw74Zdqg==}
@@ -4493,9 +4490,6 @@ snapshots:
   '@cloudflare/workerd-windows-64@1.20261217.1':
     optional: true
 
-  '@cloudflare/workers-types@5.20261210.1':
-    optional: true
-
   '@cloudflare/workers-types@5.20261217.1': {}
 
   '@cloudflare/workers-utils@0.67.1':
@@ -5358,11 +5352,11 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.63.1':
     optional: true
 
-  '@sentry/astro@11.29.0(@cloudflare/workers-types@5.20261210.1)(astro@7.5.4(@astrojs/markdown-remark@7.4.0(supports-color@8.1.1))(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(rollup@4.63.1)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(wrangler@4.177.0(@types/node@26.4.0))':
+  '@sentry/astro@11.29.0(@cloudflare/workers-types@5.20261217.1)(astro@7.5.4(@astrojs/markdown-remark@7.4.0(supports-color@8.1.1))(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(rollup@4.63.1)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(wrangler@4.177.0(@types/node@26.4.0))':
     dependencies:
       '@sentry/browser': 11.29.0
       '@sentry/bundler-plugins': 11.29.0(rollup@4.63.1)
-      '@sentry/cloudflare': 11.29.0(@cloudflare/workers-types@5.20261210.1)(rollup@4.63.1)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(wrangler@4.177.0(@types/node@26.4.0))
+      '@sentry/cloudflare': 11.29.0(@cloudflare/workers-types@5.20261217.1)(rollup@4.63.1)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(wrangler@4.177.0(@types/node@26.4.0))
       '@sentry/conventions': 0.38.0
       '@sentry/core': 11.29.0
       '@sentry/node': 11.29.0(rollup@4.63.1)
@@ -5402,7 +5396,7 @@ snapshots:
     optionalDependencies:
       rollup: 4.63.1
 
-  '@sentry/cloudflare@11.29.0(@cloudflare/workers-types@5.20261210.1)(rollup@4.63.1)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(wrangler@4.177.0(@types/node@26.4.0))':
+  '@sentry/cloudflare@11.29.0(@cloudflare/workers-types@5.20261217.1)(rollup@4.63.1)(vite@8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(wrangler@4.177.0(@types/node@26.4.0))':
     dependencies:
       '@opentelemetry/api': 1.9.1
       '@sentry/bundler-plugins': 11.29.0(rollup@4.63.1)
@@ -5412,7 +5406,7 @@ snapshots:
       '@sentry/server-utils': 11.29.0
       magic-string: 0.30.21
     optionalDependencies:
-      '@cloudflare/workers-types': 5.20261210.1
+      '@cloudflare/workers-types': 5.20261217.1
       vite: 8.4.6(@types/node@26.4.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
       wrangler: 4.177.0(@types/node@26.4.0)
     transitivePeerDependencies:
